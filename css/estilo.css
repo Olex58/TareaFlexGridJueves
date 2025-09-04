@@ -1,0 +1,72 @@
+/*flex-direction:determina el orden en el que estan dispuestos los objetos
+/*flex-wrap: wrap:respeta el tamaño de las cajas hijo*/
+/* justify-content: : ordena los elementos respecto a su posicion horizontal*/
+/*align-items: alinea los elementos*/
+.caja-flex{
+    background-color: bisque;
+    padding: 7px;
+    border: 5px;
+    border-style: solid;
+    display: flex;
+
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    height: 700px;
+}
+
+.caja-flex .caja-hijo{
+    background-color: aquamarine;
+    image-orientation: inherit;
+    margin: 5px;
+    border: 5px;
+    border-style: solid;
+    font-size: 30px;
+    width: 300px;
+}
+
+*{margin: 5px;}
+.caja-grid{
+    background-color: blueviolet;
+    padding: 10px;
+    font-size: 30px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr;
+}
+.caja-grid .hijo1{
+    background-color: crimson;
+    grid-column: 1/4;
+    grid-row: 1/2;
+}
+.caja-grid .hijo2{
+    background-color: blue;
+    text-align: center;
+    grid-column: 1/2;
+    grid-row: 2/5;
+}
+.caja-grid .hijo3{
+    background-color: darkorange;
+    text-align: center;
+    grid-column: 2/3;
+    grid-row: 2/4;
+}
+.caja-grid .hijo4{
+    background-color: darkseagreen;
+    text-align: center;
+    grid-column: 2/3;
+    grid-row: 4/5;
+}
+.caja-grid .hijo5{
+    background-color: darksalmon;
+    text-align: center;
+    grid-column: 3/4;
+    grid-row: 2/3;
+}
+.caja-grid .hijo6{
+    background-color: chartreuse;
+    text-align: center;
+    grid-column: 3/4;
+    grid-row: 3/4;
+}
